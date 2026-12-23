@@ -2,6 +2,8 @@
 
 A confidence calibration study of Mistral 7B on 1,534 law exam questions. A confident wrong answer is riskier than an unsure one, so I measured both how often the model is right and how well its confidence matches its answers.
 
+**[Try the demo](https://huggingface.co/spaces/tavishiyadav/llm-confidence-calibration):** pick a question and see how each version answered and how sure it was.
+
 I compared three versions of the same model:
 
 - **Base:** the model as it comes.
