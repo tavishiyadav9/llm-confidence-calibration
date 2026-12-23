@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" font-family="Inter,Helvetica,Arial,sans-serif">
+<style>text{fill:#191919;font-size:15px;paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}.h{font-size:20px;font-weight:600}.s{fill:#666;font-size:13px}.n{font-weight:600}.e{text-anchor:end}.m{text-anchor:middle}.a{fill:#257de0}.b{fill:#f47230}line{stroke:#e4e4e4}.z{stroke:#9a9a9a}</style>
+<rect width="1200" height="400" fill="#fff"/>
+<text x="40" y="44" class="h">Sure but wrong</text>
+<text x="40" y="70" class="s">Share of all 1,534 questions, confidence of 90% or more</text>
+<line class="z" x1="165" x2="165" y1="112" y2="330"/>
+<text x="165" y="352" class="s m">0%</text>
+<line class="" x1="282" x2="282" y1="112" y2="330"/>
+<text x="282" y="352" class="s m">20%</text>
+<line class="" x1="398" x2="398" y1="112" y2="330"/>
+<text x="398" y="352" class="s m">40%</text>
+<line class="" x1="515" x2="515" y1="112" y2="330"/>
+<text x="515" y="352" class="s m">60%</text>
+<text x="153" y="155" class="e">Base model</text>
+<path class="a" d="M165 138h309.8q4 0 4 4v16q0 4 -4 4H165z"/>
+<text x="488" y="156" class="n">53.8%</text>
+<text x="153" y="227" class="e">With retrieval</text>
+<path class="a" d="M165 210h294.7q4 0 4 4v16q0 4 -4 4H165z"/>
+<text x="473" y="228" class="n">51.2%</text>
+<text x="153" y="299" class="e">Fine-tuned</text>
+<path class="a" d="M165 282h67.2q4 0 4 4v16q0 4 -4 4H165z"/>
+<text x="245" y="300" class="n">12.2%</text>
+<text x="660" y="44" class="h">Calibration error, before and after rescaling</text>
+<text x="660" y="70" class="s">ECE on 1,074 held-out questions, lower is better</text>
+<rect class="a" x="660" y="84" width="12" height="12" rx="3"/><rect class="b" x="745" y="84" width="12" height="12" rx="3"/>
+<text x="678" y="95" class="s">Before</text>
+<text x="763" y="95" class="s">After temperature scaling</text>
+<line class="z" x1="785" x2="785" y1="112" y2="330"/>
+<text x="785" y="352" class="s m">0</text>
+<line class="" x1="902" x2="902" y1="112" y2="330"/>
+<text x="902" y="352" class="s m">0.2</text>
+<line class="" x1="1018" x2="1018" y1="112" y2="330"/>
+<text x="1018" y="352" class="s m">0.4</text>
+<line class="" x1="1135" x2="1135" y1="112" y2="330"/>
+<text x="1135" y="352" class="s m">0.6</text>
+<text x="773" y="155" class="e">Base model</text>
+<path class="a" d="M785 128h330.3q4 0 4 4v12q0 4 -4 4H785z"/>
+<text x="1128" y="143" class="n">0.57</text>
+<path class="b" d="M785 150h11.8q4 0 4 4v12q0 4 -4 4H785z"/>
+<text x="810" y="165" class="n">0.03</text>
+<text x="773" y="227" class="e">With retrieval</text>
+<path class="a" d="M785 200h319.8q4 0 4 4v12q0 4 -4 4H785z"/>
+<text x="1118" y="215" class="n">0.56</text>
+<path class="b" d="M785 222h7.1q4 0 4 4v12q0 4 -4 4H785z"/>
+<text x="805" y="237" class="n">0.02</text>
+<text x="773" y="299" class="e">Fine-tuned</text>
+<path class="a" d="M785 272h165.8q4 0 4 4v12q0 4 -4 4H785z"/>
+<text x="964" y="287" class="n">0.29</text>
+<path class="b" d="M785 294h17.6q4 0 4 4v12q0 4 -4 4H785z"/>
+<text x="816" y="309" class="n">0.04</text>
+<text x="40" y="384" class="s">Fine-tuned values are the average of three separate trainings.</text>
+</svg>

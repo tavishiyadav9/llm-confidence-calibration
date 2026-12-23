@@ -1,0 +1,36 @@
+{
+ "note": "All 1,534 questions unless marked held out (1,074 questions). fine_tuned is seed 42. Differences are against base: value, low and high end of the 95% interval.",
+ "answer_key_by_letter": [377, 367, 415, 375],
+ "systems": {
+  "base": {
+   "all_questions": {"accuracy": 0.3872, "ece": 0.5796, "auroc": 0.5602, "brier": 0.5749, "mean_confidence": 0.9668, "sure_and_wrong": 0.5385, "sure_and_right": 0.3611, "wrong_when_sure": 0.5986, "answers_by_letter": [516, 167, 560, 291]},
+   "held_out": {"temperature": 31.471, "ece_before": 0.5733, "ece_after": 0.0266, "auroc_before": 0.5585, "auroc_after": 0.5478}
+  },
+  "rag": {
+   "all_questions": {"accuracy": 0.3977, "ece": 0.5612, "auroc": 0.6037, "brier": 0.5534, "mean_confidence": 0.9588, "sure_and_wrong": 0.5124, "sure_and_right": 0.3605, "wrong_when_sure": 0.587, "answers_by_letter": [435, 172, 575, 352]},
+   "held_out": {"temperature": 23.691, "ece_before": 0.5552, "ece_after": 0.0191, "auroc_before": 0.5836, "auroc_after": 0.5836}
+  },
+  "fine_tuned": {
+   "all_questions": {"accuracy": 0.44, "ece": 0.2865, "auroc": 0.601, "brier": 0.333, "mean_confidence": 0.7229, "sure_and_wrong": 0.1193, "sure_and_right": 0.1473, "wrong_when_sure": 0.4474, "answers_by_letter": [392, 328, 436, 378]},
+   "held_out": {"temperature": 3.279, "ece_before": 0.2813, "ece_after": 0.0327, "auroc_before": 0.5956, "auroc_after": 0.595}
+  },
+  "fine_tuned_seed_43": {
+   "all_questions": {"accuracy": 0.4198, "ece": 0.3019, "auroc": 0.5947, "brier": 0.3436, "mean_confidence": 0.7202, "sure_and_wrong": 0.1252, "sure_and_right": 0.1467, "wrong_when_sure": 0.4604, "answers_by_letter": [431, 346, 398, 359]},
+   "held_out": {"temperature": 3.976, "ece_before": 0.2984, "ece_after": 0.0314, "auroc_before": 0.5941, "auroc_after": 0.593}
+  },
+  "fine_tuned_seed_44": {
+   "all_questions": {"accuracy": 0.4237, "ece": 0.3017, "auroc": 0.6045, "brier": 0.3412, "mean_confidence": 0.7255, "sure_and_wrong": 0.1206, "sure_and_right": 0.1558, "wrong_when_sure": 0.4363, "answers_by_letter": [407, 318, 451, 358]},
+   "held_out": {"temperature": 4.14, "ece_before": 0.2931, "ece_after": 0.0454, "auroc_before": 0.5925, "auroc_after": 0.5886}
+  }
+ },
+ "fine_tuned_average_of_three": {"accuracy": 0.4278, "ece": 0.2967, "auroc": 0.6001, "brier": 0.3393, "mean_confidence": 0.7229, "sure_and_wrong": 0.1217, "sure_and_right": 0.1499, "wrong_when_sure": 0.448},
+ "differences_from_base": {
+  "rag": {"accuracy": [0.0104, -0.0091, 0.0287], "ece": [-0.0184, -0.0392, 0.0021], "auroc": [0.0435, 0.0137, 0.0752], "sure_and_wrong": [-0.0261, -0.0495, -0.002]},
+  "fine_tuned": {"accuracy": [0.0528, 0.03, 0.0756], "ece": [-0.2931, -0.3176, -0.2687], "auroc": [0.0408, 0.0057, 0.0778], "sure_and_wrong": [-0.4192, -0.4446, -0.3937]},
+  "fine_tuned_seed_43": {"accuracy": [0.0326, 0.0085, 0.0554], "ece": [-0.2777, -0.301, -0.2515], "auroc": [0.0344, -0.0009, 0.0702], "sure_and_wrong": [-0.4133, -0.4387, -0.3879]},
+  "fine_tuned_seed_44": {"accuracy": [0.0365, 0.0124, 0.0587], "ece": [-0.2779, -0.3031, -0.2529], "auroc": [0.0443, 0.0101, 0.0795], "sure_and_wrong": [-0.4179, -0.4426, -0.3924]}
+ },
+ "training": {"trained_parameters": 3407872, "examples": 170, "examples_with_answer": 170, "longest_example_tokens": 865, "steps": 66, "skipped_steps": 0, "seeds": [42, 43, 44]},
+ "versions": {"torch": "2.11.0+cu130", "transformers": "5.20.2", "peft": "0.22.0", "bitsandbytes": "0.51.0"},
+ "base_questions_with_letter_share_under_half": 245
+}
